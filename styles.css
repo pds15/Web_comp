@@ -81,7 +81,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 72px;
+  height: 78px;
 }
 
 .brand {
@@ -99,9 +99,9 @@ img {
 }
 
 .brand img {
-  height: 42px;
+  height: 62px;
   width: auto;
-  border-radius: 6px;
+  border-radius: 50%;
 }
 
 .nav-links {
