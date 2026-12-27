@@ -499,6 +499,11 @@ img {
   color: #ffffff;
 }
 
+.footer-brand .brand img {
+  height: 31px;
+  width: auto;
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;
