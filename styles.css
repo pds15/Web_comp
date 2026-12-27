@@ -99,8 +99,9 @@ img {
 }
 
 .brand img {
-  width: 36px;
-  height: 36px;
+  height: 42px;
+  width: auto;
+  border-radius: 6px;
 }
 
 .nav-links {
